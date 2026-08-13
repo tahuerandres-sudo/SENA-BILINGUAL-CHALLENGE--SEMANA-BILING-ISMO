@@ -1,0 +1,6 @@
+{
+  "name": "SENA Bilingual Challenge",
+  "description": "Gamified English vocabulary quiz for SENA apprentices and instructors during Bilingualism Week.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
